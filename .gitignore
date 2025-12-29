@@ -1,0 +1,4 @@
+.DS_Store
+.koka/
+input/**/input.txt
+std/
